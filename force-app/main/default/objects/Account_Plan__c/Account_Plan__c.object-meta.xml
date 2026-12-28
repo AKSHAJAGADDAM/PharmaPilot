@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Account Plan</label>
+    <pluralLabel>Account Plans</pluralLabel>
+    <description>Objectives and priority for an HCP, used in the pre-call brief</description>
+    <nameField><label>Account Plan Number</label><type>AutoNumber</type><displayFormat>PLAN-{0000}</displayFormat><startingNumber>1</startingNumber></nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Read</sharingModel>
+    <enableActivities>false</enableActivities>
+    <enableBulkApi>true</enableBulkApi>
+    <enableHistory>false</enableHistory>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+</CustomObject>

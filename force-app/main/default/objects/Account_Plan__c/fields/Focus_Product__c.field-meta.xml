@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Focus_Product__c</fullName>
+    <label>Focus Product</label>
+    
+    <referenceTo>Product2</referenceTo><relationshipLabel>Account Plans</relationshipLabel><relationshipName>Account_Plans</relationshipName><required>false</required><type>Lookup</type>
+</CustomField>

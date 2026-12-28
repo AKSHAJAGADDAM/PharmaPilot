@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Visit Survey Request</label>
+    <pluralLabel>Visit Survey Requests</pluralLabel>
+    <description>Post-visit survey request created automatically after a visit is logged</description>
+    <nameField><label>Survey Request Number</label><type>AutoNumber</type><displayFormat>SVR-{0000}</displayFormat><startingNumber>1</startingNumber></nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <enableActivities>false</enableActivities>
+    <enableBulkApi>true</enableBulkApi>
+    <enableHistory>false</enableHistory>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+</CustomObject>
