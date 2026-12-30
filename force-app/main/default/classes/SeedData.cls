@@ -160,14 +160,17 @@ public with sharing class SeedData {
             locs.add(new Schema.Location(Name = 'PP Clinic ' + t, LocationType = locType));
         }
         insert locs;
-
+        List<User> reps = [SELECT Id FROM User WHERE FirstName = 'Priya' AND LastName = 'Rep' AND IsActive = true LIMIT 1];
+        Id visitOwner = reps.isEmpty() ? UserInfo.getUserId() : reps[0].Id;
         List<Visit> visits = new List<Visit>();
         for (Integer v = 0; v < VISIT_COUNT; v++) {
             Integer a = Math.mod(v, accs.size());
             Boolean upcoming = Math.mod(v, 12) == 0;
             Datetime start = upcoming ? now.addDays(1 + Math.mod(v, 14)) : now.addDays(-(1 + Math.mod(v * 7, 180)));
             Visit vis = new Visit(
+                                
                 AccountId = accs[a].Id,
+                OwnerId = visitOwner,
                 PlaceId = locs[Math.mod(a, locs.size())].Id,
                 Status = upcoming ? futureStatus : pastStatus,
                 PlannedVisitStartTime = start,
